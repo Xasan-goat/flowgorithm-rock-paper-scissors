@@ -1,4 +1,3 @@
-# flowgorithm-rock-paper-scissors
 # Камень, ножницы, бумага
 
 ## ТЗ
